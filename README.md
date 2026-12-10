@@ -31,10 +31,10 @@ Bringing macOS-inspired aesthetics to the freedom of GNOME Linux.
 
 ### ◈ Workspace activity
 
+[Public repositories and contribution history](https://github.com/R316N-BD?tab=overview)
+
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=R316N-BD&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101b2b&amp;title_color=7dd3fc&amp;icon_color=7dd3fc&amp;text_color=c9d9e8" alt="GitHub statistics" width="95%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=R316N-BD&amp;theme=transparent&amp;hide_border=true&amp;ring=7DD3FC&amp;fire=7DD3FC&amp;currStreakLabel=7DD3FC" alt="Contribution streak" width="95%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=R316N-BD&amp;bg_color=101b2b&amp;color=7dd3fc&amp;line=7dd3fc&amp;point=e0f2fe&amp;area=true&amp;hide_border=true" alt="Contribution activity" width="100%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=R316N-BD&amp;theme=transparent&amp;hide_border=true&amp;ring=7DD3FC&amp;fire=7DD3FC&amp;currStreakLabel=7DD3FC&amp;sideNums=E0F2FE&amp;currStreakNum=E0F2FE&amp;sideLabels=C9D9E8&amp;dates=A3B5C9" alt="Contribution streak" width="95%" />
 </div>
 
 ---
