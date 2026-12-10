@@ -34,7 +34,8 @@ Bringing macOS-inspired aesthetics to the freedom of GNOME Linux.
 [Public repositories and contribution history](https://github.com/R316N-BD?tab=overview)
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=R316N-BD&amp;theme=transparent&amp;hide_border=true&amp;ring=7DD3FC&amp;fire=7DD3FC&amp;currStreakLabel=7DD3FC&amp;sideNums=E0F2FE&amp;currStreakNum=E0F2FE&amp;sideLabels=C9D9E8&amp;dates=A3B5C9" alt="Contribution streak" width="95%" />
+<img src="assets/stats.svg" alt="CyberGlass developer statistics" width="100%" />
+<img src="assets/contributions.svg" alt="CyberGlass contribution heatmap" width="100%" />
 </div>
 
 ---
