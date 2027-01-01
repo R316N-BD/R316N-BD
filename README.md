@@ -40,6 +40,15 @@ Bringing macOS-inspired aesthetics to the freedom of GNOME Linux.
 
 ---
 
+<details>
+<summary>Maintaining the statistics cards</summary>
+
+The daily workflow refreshes the SVGs from GitHub. The generator uses only the Python standard library. Run offline tests with `python3 -m unittest discover -s tests -v`; no GitHub token or network access is needed. The live generator requires `GH_TOKEN` and `GITHUB_REPOSITORY_OWNER`.
+
+</details>
+
+---
+
 <div align="center">
 
 **Nothing has to stay default.**
